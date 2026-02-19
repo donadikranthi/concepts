@@ -1,4 +1,4 @@
-# Send Gmail from Linux
+# Send Gmail from Linux [Mail Response]
 
 Install msmtp
 ```
