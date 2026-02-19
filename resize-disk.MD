@@ -1,4 +1,4 @@
-# Resize EBS Storage
+# Resize EBS Storage 
 
 check the partitions
 ```
